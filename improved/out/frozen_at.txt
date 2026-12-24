@@ -1,0 +1,4 @@
+Wed Dec 23 17:17:56 PST 2026
+Seen before the choices were fixed: the printed values of the paper; the growth of nonfarm TFP in the release of November 2026 (0.50 and 1.08), known from the
+plan; the names of the series in the workbooks. Not seen: any value of the three software industries, and any value of the releases of 2025.
+bb3cd23a58148097238414e1c2dce596f839084ef475c845db6edb2a48eaccc7  out/choices.tsv

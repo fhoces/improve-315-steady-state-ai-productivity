@@ -1,0 +1,29 @@
+== Release of 19 December 2025, industries to 2024
+double deflation, two-year mean shares: software TFP 2.479 and 5.540; gain in the advantage 2.533; estimate 1.0130
+shares of the year before: software TFP 2.490 and 5.591; gain in the advantage 2.572; estimate 1.0289
+mean shares of the period: software TFP 2.525 and 5.475; gain in the advantage 2.422; estimate 0.9687
+mean shares of the first and last year: software TFP 2.558 and 5.452; gain in the advantage 2.367; estimate 0.9466
+wrong version, plain mean of the three industries: software TFP 2.269 and 5.336; gain in the advantage 2.538; estimate 1.0154
+wrong version, without 5415: software TFP 1.470 and 4.476; gain in the advantage 2.477; estimate 0.9909
+private nonfarm business, total factor productivity, 2012-2017: log 0.504, compound 0.505, mean of the yearly changes 0.520
+private nonfarm business, labor productivity, 2012-2017: log 1.031, compound 1.036, mean of the yearly changes 1.020
+private business, total factor productivity, 2012-2017: log 0.546, compound 0.547, mean of the yearly changes 0.540
+private business, labor productivity, 2012-2017: log 1.047, compound 1.052, mean of the yearly changes 1.040
+== Release of 21 March 2025, industries to 2023
+double deflation, two-year mean shares: software TFP 2.459 and 5.596; gain in the advantage 2.753; estimate 1.1011
+shares of the year before: software TFP 2.470 and 5.648; gain in the advantage 2.793; estimate 1.1174
+mean shares of the period: software TFP 2.505 and 5.524; gain in the advantage 2.634; estimate 1.0535
+mean shares of the first and last year: software TFP 2.538 and 5.519; gain in the advantage 2.597; estimate 1.0387
+private nonfarm business, total factor productivity, 2012-2017: log 0.500, compound 0.501, mean of the yearly changes 0.520
+private nonfarm business, labor productivity, 2012-2017: log 1.031, compound 1.036, mean of the yearly changes 1.020
+private business, total factor productivity, 2012-2017: log 0.542, compound 0.544, mean of the yearly changes 0.540
+private business, labor productivity, 2012-2017: log 1.047, compound 1.052, mean of the yearly changes 1.040
+== Release of 20 November 2026, industries to 2024
+double deflation, two-year mean shares: software TFP 2.481 and 5.980; gain in the advantage 2.920; estimate 1.1680
+shares of the year before: software TFP 2.492 and 6.035; gain in the advantage 2.964; estimate 1.1855
+mean shares of the period: software TFP 2.526 and 5.942; gain in the advantage 2.836; estimate 1.1345
+mean shares of the first and last year: software TFP 2.559 and 5.930; gain in the advantage 2.791; estimate 1.1165
+private nonfarm business, total factor productivity, 2012-2017: log 0.504, compound 0.505, mean of the yearly changes 0.520
+private nonfarm business, labor productivity, 2012-2017: log 1.031, compound 1.036, mean of the yearly changes 1.020
+private business, total factor productivity, 2012-2017: log 0.546, compound 0.547, mean of the yearly changes 0.540
+private business, labor productivity, 2012-2017: log 1.047, compound 1.052, mean of the yearly changes 1.040

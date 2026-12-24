@@ -1,0 +1,14 @@
+choice	options	chosen	why	where in the paper
+Release of the BLS accounts	21 March 2025 (in force when the paper was written; its industry tables end in 2023); 19 December 2025 (the first with industry data for 2024); 20 November 2026 (the current one)	19 December 2025 decides; the other two are reported beside it	The paper compares 2012-2017 with 2017-2024. The closest release that holds both periods for the three industries decides	Tables 1 and 2, notes and sources
+Industries	three industry groups	2017 NAICS 511, 518-519 and 5415	stated	Table 2, notes
+Aggregate economy	private business; private nonfarm business	private nonfarm business (sector XG), the only nonfarm aggregate with total factor productivity in the BLS tables	the paper says US nonfarm business sector	Table 1, title and notes
+Value added of an industry	capital costs plus labor costs; sectoral output less intermediate inputs	capital costs plus labor costs (the two are the same in the BLS accounts, tested)	the industry tables hold no value-added series	Table 2: TFP is calculated on a value-added basis
+Growth of value-added TFP	growth of sectoral-output TFP divided by the value-added share of output, year by year, with the mean share of the two years; the same with the mean share of the period	year by year	standard conversion for Tornqvist indexes	Table 2: Shares are Divisia shares
+Adding up the three industries	value-added weights, mean of the two years; plain mean	value-added weights	stated	Table 2: Shares are Divisia shares
+Growth rate	natural log difference divided by the number of years; compound rate	natural log	stated	Table 1, note 3
+Productivity advantage	unrounded; rounded to the nearest column of Table 4 (2.5)	unrounded	rounding to a column gives 1.00 for any advantage from 1.75 to 3.75, so it would test nothing	Section 5.2 and footnote 18
+Production share and labor share	as printed	0.15 and 0.6	the authors' assumptions	Section 5.2
+Main number	Table 4, row 9, column 3	1.00	the central estimate for the United States	Section 5.2
+Rule for a match	within 4 percent of 1.00 (0.96 to 1.04); if the band also passes one of the wrong versions below, the result must round to 1.00	as stated	fixed before any of our values for software industries was computed	
+Wrong versions used to test the band	W1 sectoral-output TFP, not converted; W2 the speed-up of software alone, nonfarm business not subtracted; W3 the advantage of 2017-2024 alone; W4 plain mean of the three industries; W5 without 5415; W6 the whole information sector (51)	all six		
+Industry gate	the software industries' share of nonfarm value added within 0.01 of .052 and .063	as stated	a miss would mean a wrong set of industries	Table 2, row 1

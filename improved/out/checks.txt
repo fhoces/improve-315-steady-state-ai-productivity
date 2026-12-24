@@ -1,0 +1,48 @@
+Formula: 52 of 52 printed values (Table 4 and footnote 17) reproduced 
+
+== Release of 19 December 2025: Data released December 19, 2025; industries to 2024
+capital + labor + intermediate costs less sectoral output, largest gap: 0.001 billion dollars
+software share of nonfarm value added 0.0516 and 0.0636 (printed .052 and .063): gate passed
+software TFP growth, value-added basis 2.479 and 5.538 (printed 2.5 and 5.6)
+   511: 2.610 and 4.102
+   518-519: 0.248 and 4.624
+   5415: 3.947 and 7.275
+nonfarm TFP growth 0.504 and 1.032 (printed .4 and .9); labor productivity 1.031 and 2.077 (printed .8 and 2.0)
+software contribution 0.128 and 0.352 (printed .13 and .35)
+advantage 1.975 and 4.506, difference 2.531 (printed 2.1, 4.7 and 2.6)
+estimate 1.0126 = production 0.3797 + use 0.6329 (printed 1.00)
+   W1 sectoral-output TFP, not converted: advantage 1.523, estimate 0.609
+   W2 nonfarm business not subtracted: advantage 3.060, estimate 1.224
+   W3 advantage of 2017-2024 alone: advantage 4.506, estimate 1.803
+   W4 plain mean of the industries: advantage 2.537, estimate 1.015 INSIDE THE BAND
+   W5 without 5415: advantage 2.476, estimate 0.990 INSIDE THE BAND
+   W6 whole information sector: advantage -0.639, estimate -0.256
+VERDICT: estimate 1.0126; within 4 percent True; wrong versions inside the band 2, so rounding to 1.00 is needed (False); match False
+other calculations: the printed rates 1.040; the printed software rates with our nonfarm rates 1.029
+
+== Release of 20 November 2026: Data released November 20, 2026; industries to 2025
+capital + labor + intermediate costs less sectoral output, largest gap: 0.001 billion dollars
+software share of nonfarm value added 0.0517 and 0.0637 (printed .052 and .063): gate passed
+software TFP growth, value-added basis 2.480 and 5.978 (printed 2.5 and 5.6)
+   511: 2.615 and 5.328
+   518-519: 0.248 and 4.519
+   5415: 3.947 and 7.588
+nonfarm TFP growth 0.504 and 1.083 (printed .4 and .9); labor productivity 1.031 and 2.155 (printed .8 and 2.0)
+software contribution 0.128 and 0.381 (printed .13 and .35)
+advantage 1.976 and 4.895, difference 2.919 (printed 2.1, 4.7 and 2.6)
+estimate 1.1674 = production 0.4378 + use 0.7296 (printed 1.00)
+
+== Release of 21 March 2025: Data released March 21, 2025; industries to 2023
+capital + labor + intermediate costs less sectoral output, largest gap: 0.001 billion dollars
+software share of nonfarm value added 0.0517 and 0.0627 (printed .052 and .063): gate passed
+software TFP growth, value-added basis 2.459 and 5.595 (printed 2.5 and 5.6)
+   511: 2.553 and 4.961
+   518-519: 0.246 and 4.421
+   5415: 3.946 and 6.815
+nonfarm TFP growth 0.500 and 0.885 (printed .4 and .9); labor productivity 1.031 and 1.895 (printed .8 and 2.0)
+software contribution 0.127 and 0.351 (printed .13 and .35)
+advantage 1.959 and 4.710, difference 2.751 (printed 2.1, 4.7 and 2.6)
+estimate 1.1006 = production 0.4127 + use 0.6878 (printed 1.00)
+
+== Added after the result was known: release of 21 March 2025, software industries to 2023 and nonfarm business to 2024
+nonfarm TFP growth 2017-2024 0.946 (printed .9), labor productivity 2.011 (printed 2.0); advantage 2.690, estimate 1.076
