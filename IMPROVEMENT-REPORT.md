@@ -5,8 +5,8 @@
 | Study | AI as an Innovation in the Method of Innovation: Implications for Productivity Growth in the US and Europe |
 | Authors | Filippo Bontadini, Carol Corrado, Jonathan Haskel and Cecilia Jona-Lasinio, 2025 |
 | Version used | Working paper, draft of 17 September 2025 with minor revisions of 22 October 2025 (Imperial College London, Spiral repository) |
-| Census score before | 4 of 7: code not published |
-| Census score after | 5 of 7: the calculation runs from public data and does not give the printed number under the rule fixed in advance; marks "our code", "production share and labor share as printed", "BLS release of December 2025" |
+| Census score before | 3 of 6: code not published |
+| Census score after | 4 of 6: the calculation runs from public data and does not give the printed number under the rule fixed in advance; marks "our code", "production share and labor share as printed", "BLS release of December 2025" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 1.76 dollars at API list prices for the second check and this repository. The first agent also worked on other studies, and its cost is not counted here |
