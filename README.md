@@ -4,6 +4,8 @@ Working paper, draft of 17 September 2025 with minor revisions of 22 October 202
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 29 December 2026: 5 of 6.** The census project's match rule changed that day to within 10 percent of the printed number, with no rounding condition; see the note of that date at the end of the report. 29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the paper
 by the census project, that computes the central estimate for the United States from the public productivity accounts of the Bureau of Labor
 Statistics. It gives 1.01 against the printed 1.00, a miss under the rule fixed before the run. Everything is in `improved/`. The repository

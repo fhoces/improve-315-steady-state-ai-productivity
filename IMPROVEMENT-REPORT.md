@@ -6,7 +6,7 @@
 | Authors | Filippo Bontadini, Carol Corrado, Jonathan Haskel and Cecilia Jona-Lasinio, 2025 |
 | Version used | Working paper, draft of 17 September 2025 with minor revisions of 22 October 2025 (Imperial College London, Spiral repository) |
 | Census score before | 3 of 6: code not published |
-| Census score after | 4 of 6: the calculation runs from public data and does not give the printed number under the rule fixed in advance; marks "our code", "production share and labor share as printed", "BLS release of December 2025" |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the calculation runs from public data and does not give the printed number under the rule fixed in advance; marks "our code", "production share and labor share as printed", "BLS release of December 2025" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 1.76 dollars at API list prices for the second check and this repository. The first agent also worked on other studies, and its cost is not counted here |
@@ -66,3 +66,9 @@ Python 3.11 with openpyxl 3.1.5, from the folder `improved/`:
 
 ## 9. Files
 There is no `original/` folder: nothing of the authors is included. In `improved/`: `code/`, the programs; `test/`, the made-up case and its result, and the second calculation; `out/`, checks, results, Table 4 and choices; `inputs/SOURCES.tsv`, where every input comes from.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 1.01 against 1.00 is 1 percent above: a match. The rule fixed before the run asked for 1.00 after rounding, because wrong versions also pass a 4 percent band. They also fall within 10 percent: a plain mean of the three software industries (1.015), leaving out computer systems design (0.990), and the paper's own unrounded advantage of 2.6 (1.04). The project lead chose that a known wrong version inside the threshold does not make a match a miss; it is said beside the result, as here. With the current release of the accounts the result is 1.17, 17 percent above; the release fixed before the run decides.
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
